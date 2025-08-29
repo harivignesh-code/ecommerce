@@ -1,0 +1,33 @@
+.grid{
+    /* height: 500px;
+    width: 300px;
+    border: black 20px solid;
+    background-color: blue; */
+
+}
+/* .grid1{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+} */
+
+.stamp1{
+    width: 200px;
+    height: 100px;
+}
+.stamp{
+    width: 100px;
+}
+
+
+.phone1{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+   
+
+}
+.phone{
+    height: 50px;
+    width: 50px;
+   
+    border: black 1px solid;
+}
